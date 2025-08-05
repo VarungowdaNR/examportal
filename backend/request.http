@@ -1,0 +1,23 @@
+POST http://localhost:8080/api/exams
+Content-Type: application/json
+
+{
+  "examName": "Sample Exam",
+  "duration": 60,
+  "totalMarks": 100,
+  "questions": [
+    {
+      "questionText": "What is 2 + 2?",
+      "questionType": "MCQ",
+      "options": ["1", "2", "3", "4"],
+      "correctOption": "D"
+    }
+  ]
+}
+###
+GET http://localhost:8080/api/exams/68833eb14cdc9da34da40881/questions
+Content-Type: application/json
+
+###
+GET http://localhost:8080/api/exams/search?name=social
+Content-Type: application/json
