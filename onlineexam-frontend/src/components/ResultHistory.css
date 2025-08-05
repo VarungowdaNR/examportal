@@ -1,0 +1,22 @@
+.result-history-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #fffaf2;
+  border-radius: 10px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.result-list {
+  list-style: none;
+  padding: 0;
+}
+
+.result-item {
+  padding: 1rem;
+  border-bottom: 1px solid #ddd;
+  background-color: #f8f5f2;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}

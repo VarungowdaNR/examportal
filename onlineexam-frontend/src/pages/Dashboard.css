@@ -1,0 +1,114 @@
+.dashboard-wrapper {
+  padding: 20px;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fff;
+  color: #333;
+
+  /* Background image */
+  background-image: url('https://img.freepik.com/premium-photo/blueberry-background-illustration-ai-generative_115919-24748.jpg?w=2000'); /* Replace with your image URL */
+  background-size: cover;          /* Cover entire container */
+  background-position: center;     /* Center the image */
+  background-repeat: no-repeat;    /* Prevent tiling */
+  background-attachment: fixed;    /* Optional: fixed background when scrolling */
+  
+  /* Optional: add a subtle overlay to improve text readability */
+  position: relative;
+}
+
+.dashboard-wrapper::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background: rgba(255, 255, 255, 0.75); /* White translucent overlay */
+  pointer-events: none;  /* Make sure it doesn’t block clicks */
+  z-index: 0;
+}
+
+.dashboard-wrapper > * {
+  position: relative;
+  z-index: 1; /* Ensure content is above overlay */
+}
+
+
+.dashboard-intro {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.welcome-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 0.5rem;
+  color: #2c3e50;
+  letter-spacing: 1.5px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.welcome-title .highlight {
+  color: #2980b9; /* bright blue */
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.15);
+}
+
+.welcome-tagline {
+  font-size: 1.3rem;
+  font-weight: 500;
+  text-align: center;
+  margin-bottom: 1.8rem;
+  color: #34495e;
+  font-style: italic;
+  font-family: 'Georgia', serif;
+}
+
+.about-oes.enhanced-about {
+  max-width: 700px;
+  margin: 0 auto;
+  background-color: #f9fafb;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+  color: #3a3a3a;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  font-family: 'Open Sans', sans-serif;
+}
+
+.about-oes.enhanced-about p strong {
+  color: #2c3e50;
+}
+
+.about-oes.enhanced-about p em {
+  font-style: italic;
+  color: #7f8c8d;
+}
+
+.signin-message {
+  margin-top: 25px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-align: center;
+  color: #34495e;
+  background-color: #d6eaf8;
+  padding: 15px 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(41, 128, 185, 0.15);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.signin-btn {
+  margin-top: 20px;
+  padding: 12px 24px;
+  font-size: 16px;
+  background-color: #8b2a64;
+  color: rgb(3, 3, 3);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.signin-btn:hover {
+  background-color: #8c276e;
+}

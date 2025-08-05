@@ -1,0 +1,36 @@
+.create-exam-container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 60px;
+  background-color: #ededed; /* ivory */
+  border-radius: 20px;
+  box-shadow: 0 0 10px rgba(102, 74, 74, 0.2);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.create-exam-container h2 {
+  color: #141414; /* dark brownish pastel */
+  margin-bottom: 20px;
+}
+
+.create-exam-container input,
+.create-exam-container button {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.create-exam-container button {
+  background-color: #d6cfc7; /* pastel beige */
+  color: #333;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.create-exam-container button:hover {
+  background-color: #cbbfb5;
+}

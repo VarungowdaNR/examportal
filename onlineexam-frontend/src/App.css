@@ -1,0 +1,105 @@
+.App {
+  text-align: center;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #e3e9ff 0%, #f7f7f7 100%);
+  min-height: 100vh;
+}
+
+.App-header {
+  background: linear-gradient(90deg, #6a8dff 0%, #c1d2f5 100%);
+  padding: 2em 0 1em 0;
+  color: #2d2d4a;
+  box-shadow: 0 2px 8px rgba(52, 18, 80, 0.08);
+  border-bottom-left-radius: 24px;
+  border-bottom-right-radius: 24px;
+}
+
+button {
+  padding: 0.6em 2em;
+  font-size: 1.05em;
+  margin: 1em 0.5em;
+  background: linear-gradient(90deg, #8c9cac 60%, #b6b1b4 100%);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(52, 18, 80, 0.08);
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+button:hover:not(:disabled) {
+  background: linear-gradient(90deg, #9fa0a1 60%, #f5f5dc 100%);
+  box-shadow: 0 4px 16px rgba(204, 139, 170, 0.12);
+}
+
+button:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+h1 {
+  font-size: 2.5em;
+  font-weight: 700;
+  margin-bottom: 0.5em;
+  letter-spacing: 1px;
+}
+
+h2 {
+  font-size: 1.5em;
+  font-weight: 600;
+  margin-bottom: 0.5em;
+}
+
+h3, h4 {
+  font-size: 1.1em;
+  font-weight: 500;
+  margin-bottom: 0.5em;
+}
+
+input, select {
+  padding: 0.5em;
+  margin-bottom: 1em;
+  border: 1px solid #bfc8e6;
+  border-radius: 5px;
+  font-size: 1em;
+  background: #f4f7ff;
+  transition: border 0.2s;
+}
+
+input:focus, select:focus {
+  border: 1.5px solid #6d7386;
+  outline: none;
+}
+
+ul {
+  list-style: disc inside;
+  padding-left: 1em;
+  margin-bottom: 1em;
+}
+
+div[style*="border: 1px solid"] {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(52, 18, 80, 0.08);
+  transition: box-shadow 0.2s;
+}
+
+div[style*="border: 1px solid"]:hover {
+  box-shadow: 0 4px 24px rgba(52, 18, 80, 0.16);
+}
+
+label {
+  font-weight: 500;
+  color: #2d2d4a;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  background: #e3e9ff;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #bfc8e6;
+  border-radius: 4px;
+}

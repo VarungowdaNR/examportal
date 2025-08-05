@@ -1,0 +1,131 @@
+/* TakeExam.css */
+
+.TakeExam-container {
+  max-width: 700px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #f8f5f2; /* ivory */
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(64, 64, 64, 0.2);
+  font-family: 'Segoe UI', sans-serif;
+  color: #4c3b3b; /* dark brownish pastel */
+}
+
+.TakeExam-title {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #4c3b3b; /* dark brownish pastel */
+}
+
+.timer {
+  font-size: 1.2rem;
+  color: #555555;
+  font-weight: bold;
+  margin-bottom: 20px;
+  background-color: #e4dee4;
+  border: 1px solid #ffebba;
+  padding: 10px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+
+.question-card {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  max-width: 700px;
+  margin: 20px auto;
+}
+
+.options-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.option input[type="radio"] {
+  transform: scale(1.2);
+}
+
+.option span {
+  font-weight: 500;
+}
+
+
+.short-answer-input {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-sizing: border-box;
+  color: #4c3b3b;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.submit-button-container {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.submit-button {
+  background-color: #d6cfc7; /* pastel beige */
+  border: none;
+  color: #4c3b3b;
+  padding: 12px 28px;
+  font-size: 1.1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.submit-button:hover {
+  background-color: #cbbfb5;
+}
+
+.result-container {
+  text-align: center;
+  font-size: 1.3rem;
+  color: #4c3b3b;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.result-container strong {
+  color: #4c3b3b;
+}
+
+.retake-button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #2a7ae2;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.retake-button:hover {
+  background-color: #1a5bb8;
+}
+
+.result-message {
+  margin-top: 10px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #333;
+}
